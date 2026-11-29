@@ -28,7 +28,9 @@ h3{font-size:21px}
 .btn.ghost{color:var(--accent)}
 section{padding:56px 0;border-top:1px solid var(--line)}
 .lead{color:var(--muted);max-width:640px;margin-top:0}
-.grid{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));margin-top:28px}
+.grid{display:grid;gap:20px;grid-template-columns:repeat(4,1fr);margin-top:28px}
+@media (max-width:1000px){.grid{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:560px){.grid{grid-template-columns:1fr}}
 .card{background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;isolation:isolate;transform:translateZ(0)}
 /* each card is its own steady GPU layer: without this, Chrome re-snaps playing videos (half-pixel sizes + rounded clip) when the controls hide, so they jump about 1px */
 .card .body{padding:16px 18px 18px}
@@ -44,6 +46,9 @@ ul.ticks li::before{content:"";position:absolute;left:2px;top:9px;width:14px;hei
 ol.steps{counter-reset:s;list-style:none;padding:0;margin:16px 0 0}
 ol.steps li{counter-increment:s;padding-left:40px;position:relative;margin:12px 0}
 ol.steps li::before{content:counter(s);position:absolute;left:0;top:0;width:28px;height:28px;border-radius:50%;background:var(--soft);color:var(--accent);font-weight:600;display:grid;place-items:center;font-size:14px}
+.review{margin:28px 0 0;background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:14px;padding:22px 24px}
+.review blockquote{margin:0;font-family:Fraunces,serif;font-size:19px;line-height:1.5}
+.review figcaption{margin-top:12px;color:var(--muted);font-size:15px}
 .note{background:var(--soft);border-radius:12px;padding:14px 18px;margin-top:20px;font-size:15px}
 footer{padding:36px 0 48px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
 @media (max-width:560px){nav{display:none}.hero{padding-top:48px;padding-bottom:28px}section{padding:44px 0}}
