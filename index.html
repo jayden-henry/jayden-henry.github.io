@@ -3,77 +3,103 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Jayden Henry · Holiday let video tours and co-hosting</title>
-<meta name="description" content="Video tours of holiday homes made from your listing photos, and remote co-hosting for holiday let owners in the UK.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=2">
+<title>Jayden Henry · Holiday let video tours from your photos</title>
+<meta name="description" content="Short walk-through videos of holiday lets, made from the photos you already have. £49 a property, preview first. Jayden Henry, Somerset.">
+<link rel="preload" href="fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css?v=3">
 </head>
 <body>
-<header><div class="wrap">
-  <a class="brand" href="#">Jayden Henry</a>
-  <nav><a href="#examples">Examples</a><a href="#tours">Video tours</a><a href="#cohosting">Co-hosting</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="./">Jayden Henry<span>Holiday let video tours</span></a>
+  <nav aria-label="Main"><a href="#examples">Examples</a><a href="#prices">Prices</a><a href="#cohosting">Co-hosting</a><a href="#about">About</a>
+    <a class="btn ghost keep" href="order.html" data-go style="min-height:40px;padding:0 16px;font-size:var(--t-sm)">Order</a></nav>
 </div></header>
 
-<main>
-<div class="wrap hero">
-  <h1>Help for holiday let owners</h1>
-  <p>I make video tours of holiday homes from the photos you already have, and I can help run your let remotely: guest messages, calendar, pricing and cleaners.</p>
-  <div class="btns">
-    <a class="btn primary" href="#examples">See example tours</a>
-    <a class="btn ghost" href="#cohosting">Co-hosting</a>
+<main id="main">
+<div class="wrap hero"><div class="hero-grid">
+  <div>
+    <h1>Video tours of your holiday let, made from your own photos</h1>
+    <p class="lead">I turn your listing photos into a short walk-through video for your website, social media and guest emails. No visit and no filming. You watch a preview first, and only pay if you want it.</p>
+    <div class="btns"><a class="btn" href="#examples">Watch a tour</a><a class="btn ghost" href="#prices">£49 a property</a></div>
+    <div class="check">
+      <img src="media/jayden.webp" alt="Jayden Henry" width="64" height="64">
+      <p><b>I'm Jayden Henry</b>, a sole trader near Sherborne in Somerset. If I emailed you out of the blue, ring or text me on <a href="tel:+447369241488">07369 241488</a> to check it's really me.</p>
+    </div>
   </div>
-</div>
-
-<section id="examples"><div class="wrap">
-  <h2>Example tours</h2>
-  <p class="lead">Each of these was made only from the property's listing photos. No visit, no filming.</p>
-  <div class="grid">
-    <div class="card"><video src="media/springfield-pods.mp4" poster="media/springfield-pods.jpg" controls muted playsinline preload="none"></video><div class="body"><h3>Springfield Farm Pods, Midlothian</h3><p>Glamping pods with hot tubs. Made for the owner.</p></div></div>
-    <div class="card"><video src="media/carbis-bay.mp4" poster="media/carbis-bay.jpg" controls muted playsinline preload="none"></video><div class="body"><h3>Carbis Bay, Cornwall</h3><p>A modern house by the beach.</p></div></div>
-    <div class="card"><video src="media/winchcombe.mp4" poster="media/winchcombe.jpg" controls muted playsinline preload="none"></video><div class="body"><h3>Winchcombe, Cotswolds</h3><p>A cosy cottage with a wood burner.</p></div></div>
-    <div class="card"><video src="media/loch-lomond.mp4" poster="media/loch-lomond.jpg" controls muted playsinline preload="none"></video><div class="body"><h3>Luss, Loch Lomond</h3><p>A large country house.</p></div></div>
-  </div>
-  <figure class="review">
-    <blockquote>"Jayden has put together a short promotional video for our pods using existing media we had. Jayden was easy to work with and any changes requested were dealt with promptly. The result is professional and I am delighted with the result. I'd recommend Jayden to help you with your holiday let."</blockquote>
-    <figcaption>Anna, Springfield Farm Holiday Pods</figcaption>
+  <figure class="specimen">
+    <div class="player"><video src="media/springfield-pods.mp4" poster="media/springfield-pods.jpg" controls playsinline preload="none" width="1280" height="720" aria-label="Springfield Farm Pods video tour"></video></div>
+    <figcaption class="facts">
+      <span><b>Springfield Farm Pods, Midlothian.</b> Made from the owner's own listing photos, like these:</span>
+      <span class="photos">
+        <img src="media/springfield-photos/1.jpg" alt="Pod and garden" width="360" height="240">
+        <img src="media/springfield-photos/2.jpg" alt="Twin beds" width="360" height="240">
+        <img src="media/springfield-photos/3.jpg" alt="Double bedroom" width="360" height="240">
+        <img src="media/springfield-photos/4.jpg" alt="Kitchen" width="360" height="240">
+        <img src="media/springfield-photos/5.jpg" alt="Lounge" width="360" height="240">
+        <img src="media/springfield-photos/6.jpg" alt="Open-plan living room" width="360" height="240">
+      </span>
+    </figcaption>
   </figure>
+</div></div>
+
+<section id="examples" class="band"><div class="wrap">
+  <h2>Tours I've made</h2>
+  <p class="lead">Each one was made only from the property's existing photos.</p>
+
+  <figure class="quote big">
+    <blockquote>"Jayden has put together a short promotional video for our pods using existing media we had. Jayden was easy to work with and any changes requested were dealt with promptly. The result is professional and I am delighted with the result. I'd recommend Jayden to help you with your holiday let."</blockquote>
+    <figcaption>Anna, Springfield Farm Holiday Pods (the tour at the top of this page)</figcaption>
+  </figure>
+
+  <div class="cards">
+    <div class="card"><figure class="player"><video src="media/carbis-bay.mp4" poster="media/carbis-bay.jpg" controls playsinline preload="none" width="1280" height="720" aria-label="Carbis Bay video tour"></video></figure><div class="body"><h3>Carbis Bay, Cornwall</h3><p>A modern house by the beach.</p></div></div>
+    <div class="card"><figure class="player"><video src="media/winchcombe.mp4" poster="media/winchcombe.jpg" controls playsinline preload="none" width="1280" height="720" aria-label="Winchcombe video tour"></video></figure><div class="body"><h3>Winchcombe, Cotswolds</h3><p>A cosy cottage with a wood burner.</p></div></div>
+    <div class="card"><figure class="player"><video src="media/loch-lomond.mp4" poster="media/loch-lomond.jpg" controls playsinline preload="none" width="1280" height="720" aria-label="Loch Lomond video tour"></video></figure><div class="body"><h3>Luss, Loch Lomond</h3><p>A large country house.</p></div></div>
+  </div>
+  <p class="note">These three are examples I made from public listing photos.</p>
 </div></section>
 
-<section id="tours"><div class="wrap">
-  <h2>Video tours</h2>
-  <p class="lead">A walk-through video helps guests picture the place before they book. You can add it to your website, your listings and social media.</p>
-  <div class="two">
-    <div class="panel">
-      <p style="margin:0;color:var(--muted)">Launch price</p>
-      <p class="price">£49 <small>per property</small></p>
-      <ul class="ticks">
-        <li>Made from your existing listing photos</li>
-        <li>HD video file that's yours to keep and use anywhere</li>
-        <li>Changes until you're happy with it</li>
-        <li>Deals for several properties: 3 for £129, 5 for £199</li>
-      </ul>
-      <div class="btns">
-        <a class="btn primary" href="order.html">Pay for a video</a>
-        <a class="btn ghost" href="mailto:jayden.a.henry@outlook.com?subject=Video%20tour%20details&amp;body=Property%20name%3A%0D%0ALink%20to%20your%20listing%20or%20website%3A%0D%0A%0D%0AOrder%20of%20rooms%20you'd%20like%20(optional)%3A%0D%0A%0D%0AAny%20extra%20photos%20can%20be%20attached%20to%20this%20email.%0D%0A">Send details</a>
-      </div>
-    </div>
-    <div class="panel">
-      <h3>How it works</h3>
-      <ol class="steps">
-        <li>Send me a link to your listing or website.</li>
-        <li>I make the tour from your photos, usually within a couple of days.</li>
-        <li>You ask for any changes, then get the finished file.</li>
-      </ol>
+<section id="prices"><div class="wrap split">
+  <div>
+    <h2>Prices</h2>
+    <div class="rates">
+      <table>
+        <tr><th scope="row">1 property</th><td><b>£49</b></td></tr>
+        <tr><th scope="row">3 properties</th><td><b>£129</b><small>£43 each</small></td></tr>
+        <tr><th scope="row">5 properties</th><td><b>£199</b><small>£39.80 each</small></td></tr>
+      </table>
+      <div class="btns"><a class="btn wide" href="order.html" data-go>Order video tours</a></div>
     </div>
   </div>
+  <div>
+    <h3>What you get</h3>
+    <ul class="ticks">
+      <li>A watermarked preview first, usually within a couple of days. Pay only if you want it.</li>
+      <li>The finished HD video, yours to keep and use anywhere.</li>
+      <li>Up to three rounds of changes before you pay, and as many as you like after.</li>
+      <li>For your own website, Facebook, Instagram and YouTube, and as a link in guest emails.</li>
+    </ul>
+    <div class="limits">
+      <p><b>What a photos-only tour can't do.</b> It shows only what your photos show. If your photos aren't enough for a good tour, I'll tell you before you pay anything.</p>
+    </div>
+  </div>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <h2>How it works</h2>
+  <ol class="steps">
+    <li><div><b>Send me a link to your listing or website</b><p>Or email the photos you'd like used.</p></div></li>
+    <li><div><b>I make a preview from your photos</b><p>Usually within a couple of days. It has a watermark until you've paid.</p></div></li>
+    <li><div><b>Ask for changes, then pay if you like it</b><p>I send the finished video without the watermark.</p></div></li>
+  </ol>
+  <div class="btns" style="margin-top:var(--s6)"><a class="btn" href="mailto:jayden.a.henry@outlook.com?subject=Video%20tour&amp;body=Property%20name%3A%0D%0ALink%20to%20your%20listing%20or%20website%3A%0D%0A%0D%0AOrder%20of%20rooms%20you'd%20like%20(optional)%3A%0D%0A">Send me your listing</a></div>
 </div></section>
 
 <section id="cohosting"><div class="wrap">
   <h2>Co-hosting</h2>
-  <p class="lead">I can run the day-to-day side of your holiday let remotely, so you don't have to. You stay in control and can stop at any time.</p>
-  <div class="two">
+  <p class="lead">I can run the day-to-day side of your holiday let remotely. You stay in control and can stop at any time.</p>
+  <div class="split">
     <div class="panel">
       <h3>What I do</h3>
       <ul class="ticks">
@@ -83,29 +109,32 @@
         <li>Find and organise local cleaners and a handyman if you need them</li>
         <li>A free video tour of your property</li>
       </ul>
-      <div class="note">I work with Booking.com, Vrbo and your own direct bookings.</div>
+      <p class="note">I work with Booking.com, Vrbo and your own direct bookings.</p>
     </div>
     <div class="panel">
-      <p style="margin:0;color:var(--muted)">Full-service co-hosting</p>
+      <p class="muted" style="margin:0">Full-service co-hosting</p>
       <p class="price">20% <small>of bookings</small></p>
-      <p style="margin:6px 0 0;color:var(--muted)">No setup fee, and you can stop any time with a month's notice. I only get paid when you get bookings.</p>
-      <div class="btns"><a class="btn primary" href="mailto:jayden.a.henry@outlook.com?subject=Co-hosting">Ask about co-hosting</a></div>
+      <p class="muted">No setup fee, and you can stop any time with a month's notice. I only get paid when you get bookings.</p>
+      <div class="btns"><a class="btn" href="mailto:jayden.a.henry@outlook.com?subject=Co-hosting">Ask about co-hosting</a></div>
     </div>
   </div>
 </div></section>
 
-<section id="about"><div class="wrap">
-  <h2>About me</h2>
-  <p class="lead">I'm Jayden, based in Somerset near Sherborne. I've just started out, helping holiday let owners get more bookings with better videos and less work on their side. Everything is done by email, so wherever your property is in the UK, I can help.</p>
-</div></section>
-
-<section id="contact"><div class="wrap">
-  <h2>Get in touch</h2>
-  <p class="lead">Email me with a link to your property and what you're after.</p>
-  <div class="btns"><a class="btn primary" href="mailto:jayden.a.henry@outlook.com">jayden.a.henry@outlook.com</a></div>
+<section id="about" class="band"><div class="wrap about">
+  <img src="media/jayden.webp" alt="Jayden Henry" width="220" height="220" loading="lazy">
+  <div>
+    <h2>About me</h2>
+    <p class="lead">I'm Jayden, based in Somerset near Sherborne. I've just started out, helping holiday let owners get more bookings with better videos and less work on their side. Everything is done by email, so wherever your property is in the UK, I can help.</p>
+    <p>Email <a href="mailto:jayden.a.henry@outlook.com">jayden.a.henry@outlook.com</a> or call or text <a href="tel:+447369241488">07369 241488</a>.</p>
+  </div>
 </div></section>
 </main>
 
-<footer><div class="wrap">© 2026 Jayden Henry · Holiday let video tours and co-hosting</div></footer>
+<footer><div class="wrap"><span>© 2026 Jayden Henry, sole trader, Somerset</span><span>Holiday let video tours and co-hosting</span></div></footer>
+<script>
+// a link that leaves the page shows it's working at once (hive/dashboards.md tap feedback); reset when coming back
+document.addEventListener('click', function (e) { var a = e.target.closest('a[data-go]'); if (a) a.setAttribute('aria-busy', 'true'); });
+addEventListener('pageshow', function () { document.querySelectorAll('[aria-busy]').forEach(function (a) { a.removeAttribute('aria-busy'); }); });
+</script>
 </body>
 </html>

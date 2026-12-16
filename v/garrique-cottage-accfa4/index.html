@@ -5,22 +5,27 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
 <title>Garrique Cottage: video tour preview · Jayden Henry</title>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../../style.css?v=2">
-<style>
-.watch{padding-top:40px;padding-bottom:64px} .watch h1{font-size:clamp(28px,5vw,40px)} .watch p{color:var(--muted);max-width:640px}
-.vids{display:flex;flex-wrap:wrap;gap:24px;align-items:flex-start;margin-top:24px}
-figure{margin:0} figure.wide{flex:1 1 560px;max-width:760px} figure.tall{flex:0 0 auto;width:min(340px,100%,calc(80vh * 9 / 16))}
-video{display:block;width:100%;height:auto;border-radius:12px;background:#000} figure.wide video{aspect-ratio:16/9} figure.tall video{aspect-ratio:9/16} video{object-fit:contain}
-figcaption{font-size:15px;color:var(--muted);margin-top:8px}
-</style>
+<link rel="preload" href="../../fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../style.css?v=3">
 </head>
 <body>
-<header><div class="wrap"><a class="brand" href="../../">Jayden Henry</a></div></header>
-<main><div class="wrap watch">
+<header class="top"><div class="wrap"><a class="brand" href="../../">Jayden Henry<span>Holiday let video tours</span></a></div></header>
+<main class="narrow watch">
   <h1>Garrique Cottage</h1>
-  <p>Your video tour preview. Press play to watch it here. The watermark comes off in the full version.</p>
-  <div class="vids"><figure class="wide"><video src="tour-1.mp4" poster="tour-1.jpg" width="1920" height="1080" controls playsinline preload="metadata"></video><figcaption>Landscape</figcaption></figure></div>
-</div></main>
+  <p class="lead" style="margin-top:var(--s3)">Your video tour preview. Press play to watch it here. The watermark comes off in the finished video.</p>
+  <div class="vids"><figure class="wide"><div class="player"><video src="tour-1.mp4" poster="tour-1.jpg" width="1280" height="720" controls playsinline preload="metadata"></video></div></figure></div>
+  <div class="pay">
+    <h2>Like it? Get the finished video</h2>
+    <p class="sure">You get the finished HD video without the watermark, yours to keep and use anywhere.</p>
+    <div class="btns"><a class="btn wide" href="https://buy.stripe.com/3cI3cuasI16q3mA5qng3602?client_reference_id=garrique-cottage-accfa4" data-go>Pay £49 for this tour</a></div>
+    <p class="sure">Secure card payment with Stripe. Once you've paid, I email you the finished video.</p>
+  </div>
+  <figure class="quote"><blockquote>"Jayden has put together a short promotional video for our pods using existing media we had. Jayden was easy to work with and any changes requested were dealt with promptly. The result is professional and I am delighted with the result. I&#x27;d recommend Jayden to help you with your holiday let."</blockquote><figcaption>Anna, Springfield Farm Holiday Pods</figcaption></figure>
+  <p class="ask">Want something changed first? Just reply to my email. Questions? Call or text <a href="tel:+447369241488">07369 241488</a>.</p>
+</main>
+<script>
+document.addEventListener('click', function (e) { var a = e.target.closest('a[data-go]'); if (a) a.setAttribute('aria-busy', 'true'); });
+addEventListener('pageshow', function () { document.querySelectorAll('[aria-busy]').forEach(function (a) { a.removeAttribute('aria-busy'); }); });
+</script>
 </body>
 </html>
