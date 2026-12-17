@@ -173,6 +173,15 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
 .pay .sure { font-size: var(--t-sm); color: var(--muted); margin: 0; }
 .watch .quote { margin-top: var(--s6); }
 .watch .ask { margin-top: var(--s6); font-size: var(--t-sm); color: var(--ink-2); }
+.vids figure > p { margin: var(--s4) 0 0; }  /* Download sits apart from the player (Jayden 17 Dec) */
+.review label { display: block; font-size: var(--t-sm); font-weight: 600; margin: var(--s5) 0 var(--s2); }
+.review textarea, .review input[type=text] { display: block; width: 100%; box-sizing: border-box; font: inherit; color: var(--ink);
+  padding: var(--s3); border: 1px solid var(--edge-2); border-radius: var(--r-sm); background: var(--card); }
+.review input[type=text] { min-height: var(--control); }
+.review label.tick { display: flex; gap: var(--s3); align-items: center; font-weight: 400; }
+.review label.tick input { width: 22px; height: 22px; margin: 0; accent-color: var(--door); }
+.review .btns { margin-bottom: var(--s4); }
+.review .btn { width: 100%; }
 
 /* tablet and phone */
 @media (max-width: 960px) {

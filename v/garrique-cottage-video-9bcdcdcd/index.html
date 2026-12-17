@@ -14,6 +14,32 @@
   <h1>Garrique Cottage</h1>
   <p class="lead" style="margin-top:var(--s3)">Thank you! Here is your finished video tour in full HD, with no watermark. It's yours to keep and use on your listing, website and social media.</p>
   <div class="vids"><figure class="wide"><div class="player"><video src="tour-1.mp4" poster="tour-1.jpg" width="1920" height="1080" controls playsinline preload="metadata"></video></div><p><a class="btn wide" href="tour-1.mp4" download="Garrique Cottage - video tour.mp4">Download the video</a></p></figure></div>
+  <form class="pay review" id="review" hidden>
+    <h2>Happy with your video?</h2>
+    <p class="sure">A few words about how it went would really help other owners decide. It takes a minute.</p>
+    <label for="rv-text">What did you think?</label>
+    <textarea id="rv-text" rows="4" required placeholder="How it went, what you liked, how it's helped your listing"></textarea>
+    <label for="rv-name">Name to show with it</label>
+    <input id="rv-name" type="text" autocomplete="name" placeholder="e.g. Fiona, Garrique Cottage">
+    <label class="tick"><input id="rv-ok" type="checkbox"> You can show this on your website</label>
+    <div class="btns"><button class="btn">Send my review</button></div>
+    <p class="sure">This opens your email app with it written out: just press send. Or email it to <a href="mailto:jaydenalistairhenry@icloud.com">jaydenalistairhenry@icloud.com</a>.</p>
+  </form>
+<script>
+(function () {
+  var f = document.getElementById('review'), k = 'downloaded:' + location.pathname;
+  var show = function () { f.hidden = false; };
+  try { if (localStorage.getItem(k)) show(); } catch (e) {}
+  document.addEventListener('click', function (e) { if (e.target.closest('a[download]')) { show(); try { localStorage.setItem(k, 1); } catch (x) {} } });
+  f.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var g = function (id) { return document.getElementById(id); };
+    var body = g('rv-text').value.trim() + '\n\nName to show: ' + (g('rv-name').value.trim() || '(none given)') +
+      '\nOK to show on the website: ' + (g('rv-ok').checked ? 'yes' : 'no');
+    location.href = 'mailto:jaydenalistairhenry@icloud.com?subject=' + encodeURIComponent("Review: Garrique Cottage") + '&body=' + encodeURIComponent(body);
+  });
+})();
+</script>
   <p class="ask">On an iPhone, the download goes to the Files app (Downloads). Anything you'd like changed? Just reply to my email. Questions? Call or text <a href="tel:+447369241488">07369 241488</a>.</p>
 </main>
 </body>
