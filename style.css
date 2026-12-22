@@ -1,12 +1,6 @@
-/* Jayden Henry: holiday let video tours (17 Dec 2026). Built on the Spartan Leads app's design system rules
-   (hive/dashboards.md): one token set, a fixed type scale, a 4px spacing grid, cards clearly lighter than the page,
-   every text colour WCAG AA, press and busy states, clean at 375px. Content follows LeadGen/research/site-design.md
-   and airbnb-site-teardown.md: real work shown inline with the photos it came from, price and limits stated, a
-   "check me" line for owners told to verify cold approaches, no fake proof, no Fraunces/Inter/cream-serif AI look.
-   Identity: a red-oxide front-door colour and the plain paperwork of a let (rate card, welcome-book rows). */
 @font-face { font-family: Archivo; src: url("fonts/archivo-latin.woff2") format("woff2"); font-weight: 100 900; font-stretch: 62% 125%; font-display: swap; }
 :root {
-  --page: #ebe8e1; --card: #ffffff; --subtle: #f6f4ef; --line: #e5e1d8; --edge: #d2ccc0; --edge-2: #b9b2a4;
+  --page: #ebe8e1; --card: #ffffff; --subtle: #f6f4ef; --line: #e5e1d8; --edge: #d2ccc0; --edge-2: #857e70;
   --ink: #1b2530; --ink-2: #34404c; --muted: #57616b;
   --door: #9b3a24; --door-dk: #7a2c1a; --door-bg: #f6e4de; --door-press: #82301d;
   --ok: #1d6b44; --ok-bg: #e3f1e8;
@@ -40,7 +34,7 @@ p { margin: 0 0 var(--s4); }
 .skip { position: absolute; left: -999px; }
 .skip:focus { left: var(--s3); top: var(--s3); background: var(--card); padding: var(--s2) var(--s3); z-index: 10; }
 section { padding: var(--section) 0; }
-section[id] { scroll-margin-top: 72px; }
+section[id], .card[id] { scroll-margin-top: 72px; }
 .band { background: var(--card); border-top: 1px solid var(--edge); border-bottom: 1px solid var(--edge); }
 
 /* buttons: one shape; pressed at once; a busy spinner and a lock on links that leave the site (pay, order) */
@@ -76,7 +70,7 @@ section[id] { scroll-margin-top: 72px; }
 .hero .lead { margin: var(--s6) 0 var(--s8); }
 .hero .player { box-shadow: var(--lift); }
 
-/* "check me": who I am and how to check, for owners told to verify any cold approach */
+/* who I am */
 .check { display: grid; grid-template-columns: auto 1fr; gap: var(--s4); align-items: center; margin-top: var(--s8);
   padding: var(--s4); background: var(--card); border: 1px solid var(--edge); border-radius: var(--r); max-width: 34em; }
 .check img { width: 64px; height: 64px; border-radius: 50%; object-fit: cover; display: block; }
@@ -173,7 +167,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
 .pay .sure { font-size: var(--t-sm); color: var(--muted); margin: 0; }
 .watch .quote { margin-top: var(--s6); }
 .watch .ask { margin-top: var(--s6); font-size: var(--t-sm); color: var(--ink-2); }
-.vids figure > p { margin: var(--s4) 0 0; }  /* Download sits apart from the player (Jayden 17 Dec) */
+.vids figure > p { margin: var(--s4) 0 0; }
 .review label { display: block; font-size: var(--t-sm); font-weight: 600; margin: var(--s5) 0 var(--s2); }
 .review textarea, .review input[type=text] { display: block; width: 100%; box-sizing: border-box; font: inherit; color: var(--ink);
   padding: var(--s3); border: 1px solid var(--edge-2); border-radius: var(--r-sm); background: var(--card); }
@@ -194,6 +188,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
   .hero-grid, .split, .about { grid-template-columns: 1fr; gap: var(--s8); }
   .hero .btns .btn { flex: 1 1 100%; }
   .about img { max-width: 160px; }
+  .about p a { display: inline-block; padding: 12px 0; }
   .photos { grid-template-columns: repeat(3, 1fr); }
   .rates, .panel, .pay { padding-left: var(--s5); padding-right: var(--s5); }
   .steps li { padding: var(--s4) var(--s5); }
