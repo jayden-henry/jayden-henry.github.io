@@ -199,3 +199,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
   .check img { width: 56px; height: 56px; }
 }
 [data-count-off] { font: inherit; color: inherit; background: none; border: 0; padding: var(--s2) 0; text-decoration: underline; cursor: pointer; }
+.why { margin-top: var(--s6); }
+.why p { margin: 0 0 var(--s2); color: var(--ink-2); }
+.why button, .why a { font: inherit; font-size: var(--t-sm); display: inline-flex; align-items: center; min-height: 44px; margin: var(--s1) var(--s1) var(--s1) 0; padding: 0 var(--s4); border: 1px solid var(--edge-2); border-radius: var(--r); background: var(--card); color: var(--ink); text-decoration: none; cursor: pointer; }
+.why button:hover, .why a:hover { background: var(--door-bg); }
