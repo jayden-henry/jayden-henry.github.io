@@ -1,6 +1,5 @@
 /* Counts visits, and where people stop, so the page can be made better. No cookies, no visitor ID, nothing anyone types:
-   each thing below is added to a daily total. Shared by Spartan Leads, the video tours site and NoFace Engine; the
-   master copy is LeadGen/site-count/count.js, so change it there and copy it out.
+   each thing below is added to a daily total.
    ?me=1 once on a device stops counting it (?me=0 undoes it); a [data-count-off] button does the same for a visitor. */
 (function () {
   var me = document.currentScript, have = {}, sent = {}, human = false, field = '', page = location.pathname.replace(/(index)?(\.html)?$/, '').replace(/^\//, '') || 'home';
@@ -74,7 +73,7 @@
       if (!b) return;
       add('because: ' + b.textContent.trim().slice(0, 80));
       var p = w.querySelector('p');
-      p.textContent = 'Thanks, that helps.';
+      p.textContent = 'Thanks, that helps.' + (b.protocol === 'mailto:' ? ' The address is ' + decodeURIComponent(b.pathname) + ', if your email app didn\'t open.' : '');
       p.tabIndex = -1;
       setTimeout(function () { w.replaceChildren(p); if (b.localName === 'button') p.focus({ preventScroll: true }); });  // after a link has been followed
     });
@@ -87,7 +86,7 @@
   document.addEventListener('click', function (e) {
     var a = e.target.closest('a[href]'), b = e.target.closest('[data-count]');
     if (b) return add(b.dataset.count);
-    if (e.target.closest('[data-why] a, [data-why] button')) return;
+    if (e.target.closest('[data-why]')) return;
     if (!a) {
       if (!e.target.closest('button, summary, input, select, textarea, label, video, dialog, [role=button]')) add('nothing: ' + place(e.target));
       return;
