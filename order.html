@@ -6,7 +6,8 @@
 <title>Order video tours · Jayden Henry</title>
 <meta name="description" content="Order a video tour of your holiday let, made from the photos you already have. £49 for one property, £129 for three, £199 for five.">
 <link rel="preload" href="fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=4">
+<link rel="stylesheet" href="style.css?v=5">
+<script src="count.js?v=2" data-site="tours" data-to="https://script.google.com/macros/s/AKfycbxm_C9TmXxXqD6EtUSQIINY2MALYKzem5iovVjBdVF9ugoUb7SJWxtlXsR7Nf552J2xlQ/exec" defer></script>
 <style>#pay { list-style: none; padding: 0; margin: var(--s4) 0 0; display: grid; gap: var(--s3); }</style>
 </head>
 <body>
@@ -19,14 +20,14 @@
   <p class="lead" style="margin-top:var(--s3)">How many properties would you like a video tour for? The best price is worked out for you.</p>
 
   <div class="picker">
-    <button type="button" id="minus" aria-label="One fewer">−</button>
+    <button type="button" id="minus" data-count="changed the number of tours" aria-label="One fewer">−</button>
     <input id="n" type="number" min="1" max="20" value="1" inputmode="numeric" aria-label="Number of video tours">
-    <button type="button" id="plus" aria-label="One more">+</button>
+    <button type="button" id="plus" data-count="changed the number of tours" aria-label="One more">+</button>
   </div>
   <div class="quick" role="group" aria-label="Quick pick">
-    <button type="button" data-n="1">1 tour · £49</button>
-    <button type="button" data-n="3">3 tours · £129</button>
-    <button type="button" data-n="5">5 tours · £199</button>
+    <button type="button" data-n="1" data-count="picked 1 tour">1 tour · £49</button>
+    <button type="button" data-n="3" data-count="picked 3 tours">3 tours · £129</button>
+    <button type="button" data-n="5" data-count="picked 5 tours">5 tours · £199</button>
   </div>
 
   <div class="pay">
@@ -43,7 +44,7 @@
   <p class="note">Need more than 20? <a href="mailto:jayden.a.henry@outlook.com?subject=Video%20tours%20for%20more%20than%2020%20properties">Email me</a> for a price.</p>
 </main>
 
-<footer><div class="wrap"><span>© 2026 Jayden Henry, sole trader, 26 Plover Road, Milborne Port, DT9 5DA</span><span>Holiday let video tours and co-hosting · <a href="terms.html">Terms and privacy</a></span></div></footer>
+<footer><div class="wrap"><span>© 2026 Jayden Henry, sole trader, 26 Plover Road, Milborne Port, DT9 5DA</span><span>Holiday let video tours and co-hosting · <a href="terms.html">Terms and privacy</a></span><span>This site counts visits, without cookies or names. <button type="button" data-count-off>Don't count mine</button></span></div></footer>
 
 <script>
 const LINK = { 1: "https://buy.stripe.com/3cI3cuasI16q3mA5qng3602", 3: "https://buy.stripe.com/28EeVcbwMeXg7CQf0Xg3603", 5: "https://buy.stripe.com/dRmdR88kA6qK8GU1a7g3604" };

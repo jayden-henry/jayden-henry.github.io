@@ -198,3 +198,4 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
   .check { grid-template-columns: 1fr; }
   .check img { width: 56px; height: 56px; }
 }
+[data-count-off] { font: inherit; color: inherit; background: none; border: 0; padding: var(--s2) 0; text-decoration: underline; cursor: pointer; }
